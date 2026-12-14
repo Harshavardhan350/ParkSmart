@@ -1,0 +1,21 @@
+{
+  "name": "parksmart-vue",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "Harshavardhan Kurapati",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "vite": "^7.3.8",
+    "vue": "^3.5.47"
+  },
+  "private": true
+}

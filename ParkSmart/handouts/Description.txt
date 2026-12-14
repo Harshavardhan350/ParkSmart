@@ -1,0 +1,8 @@
+Project Title
+ParkSmart – Campus Parking Reservation System
+
+Type of Data You Will Retrieve From the API
+My app will retrieve 36 sample parking spaces across three fictional campus lots. Each record will include the space number, lot name, entrance location, vehicle type, availability status, reservation start time, duration and expiration time.
+
+Methodology
+I will use Vue.js to build a single-page app where students can search for a lot, check how many spaces are free and reserve a space for a set time. Express.js will handle requests, and MongoDB will store the parking records. Students will be able to cancel their own reservations. The map will show each space with a color and a text label. The server will release expired reservations and prevent two students from booking the same space at the same time.

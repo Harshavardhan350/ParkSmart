@@ -1,0 +1,10 @@
+{
+  "name": "parksmart-campus",
+  "private": true,
+  "scripts": {
+    "setup": "npm ci --prefix express && npm ci --prefix vue",
+    "start": "node start.js",
+    "test": "npm test --prefix express",
+    "build": "npm run build --prefix vue"
+  }
+}
